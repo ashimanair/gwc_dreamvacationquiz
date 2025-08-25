@@ -2,37 +2,105 @@
 body {
   font-family: "Benton Sans", "Helvetica Neue", helvetica, arial, sans-serif;
   margin: 2em;
+  background: #2d1e3f; /* deep muted purple */
+  color: #f3eaff; /* light text for contrast */
+
 }
 
 /* STYLE TEXT */
 h1 {
-  font-style: italic;
-  color: #0d9c90;
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 40px;
+  color: white;
+  font-weight: bold;
 }
 
 h2 {
   margin-top: 2em; 
+  display: flex;
+  justify-content: center;
+}
+
+p{
+  font-size: 18px;
+}
+
+header {
+  background: linear-gradient(135deg, #4b367c, #6b4eff, #9a84ff);
+  padding: 2em;
+  border-radius: 15px;
+  max-width: 700px;
+  margin: 2em auto;
+  box-shadow: 0 4px 12px rgba(107, 78, 255, 0.4);
+  text-align: center;
+  color: white;
+  font-family: 'Georgia', serif;
 }
 
 /* STYLE FLEX CONTAINER */
 .question {
   display: flex;
-  /* uncomment the next line to center the questions and answers */
-  /* justify-content: center; */
+  justify-content: center; */
   margin-top: 2em;
 }
   
 /* STYLE FLEX ITEM */
 .answer-choice {
   margin: 5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;  /* centers content horizontally */
 }
+
 
 /* STYLE IMAGES */
 .answer-choice img {
   height: 10em;
+  border-radius: 10px;
+  padding: 5px;
 }
 
+
 /* STYLE BUTTON */
-button { 
+button {
   margin-top: 5px;
+  padding: 10px 20px;
+  border: none;
+  background-color: #d7c4f1; 
+  color: #3e2a5d;
+  border-radius: 5px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-weight: bold;
 }
+
+button:hover {
+  background-color: #a688cf; /* richer lavender */
+}
+
+#restart {
+  background-color: #d7c4f1;
+  color: #3e2a5d;
+  border: 3px solid #6b4eff;
+  font-weight: 700;
+  font-size: 1.1em;
+  padding: 14px 28px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: block;
+  margin: 20px auto 0 auto;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+#restart:hover {
+  background-color: #6b4eff;
+  border-color: #9a84ff;
+  color: white;
+}
+
+
+
+
+
+
